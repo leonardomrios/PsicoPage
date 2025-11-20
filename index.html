@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Neuropsicóloga Amada ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card-container {
+            perspective: 1000px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Elementos decorativos flotantes */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            opacity: 0;
+            animation: float 3s ease-in infinite;
+        }
+
+        .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 30%; animation-delay: 1s; }
+        .heart:nth-child(3) { left: 50%; animation-delay: 2s; }
+        .heart:nth-child(4) { left: 70%; animation-delay: 0.5s; }
+        .heart:nth-child(5) { left: 90%; animation-delay: 1.5s; }
+
+        @keyframes float {
+            0% {
+                bottom: -50px;
+                opacity: 0;
+            }
+            50% {
+                opacity: 0.8;
+            }
+            100% {
+                bottom: 100%;
+                opacity: 0;
+            }
+        }
+
+        .brain-icon {
+            text-align: center;
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        h1 {
+            color: #6b2f5c;
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            animation: slideDown 1s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .subtitle {
+            color: #8b4789;
+            text-align: center;
+            font-size: 16px;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .bible-verse {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border-left: 5px solid #d4a5a5;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            animation: slideRight 1.2s ease-out;
+        }
+
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .verse-text {
+            color: #5a3e5a;
+            font-size: 17px;
+            line-height: 1.6;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .verse-reference {
+            color: #8b4789;
+            font-size: 14px;
+            text-align: right;
+            font-weight: bold;
+        }
+
+        .message {
+            color: #4a2545;
+            font-size: 16px;
+            line-height: 1.8;
+            text-align: justify;
+            margin: 25px 0;
+            animation: fadeInUp 1.5s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .signature {
+            text-align: right;
+            color: #6b2f5c;
+            font-size: 18px;
+            margin-top: 30px;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        .date {
+            text-align: center;
+            color: #8b4789;
+            font-size: 14px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(139, 71, 137, 0.3);
+        }
+
+        .footer-icon {
+            text-align: center;
+            font-size: 30px;
+            margin-top: 15px;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            25% {
+                transform: scale(1.2);
+            }
+            50% {
+                transform: scale(1);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .card {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .brain-icon {
+                font-size: 60px;
+            }
+            
+            .message {
+                font-size: 15px;
+            }
+        }
+
+        /* Flores decorativas */
+        .flower {
+            position: absolute;
+            opacity: 0.3;
+            font-size: 40px;
+        }
+
+        .flower:nth-child(6) { top: 20px; right: 20px; animation: rotate 10s linear infinite; }
+        .flower:nth-child(7) { bottom: 30px; left: 20px; animation: rotate 12s linear infinite reverse; }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <!-- Corazones flotantes -->
+            <div class="heart">❤️</div>
+            <div class="heart">💕</div>
+            <div class="heart">💖</div>
+            <div class="heart">❤️</div>
+            <div class="heart">💕</div>
+            
+            <!-- Flores decorativas -->
+            <div class="flower">🌸</div>
+            <div class="flower">🌺</div>
+
+            <div class="brain-icon">🧠💖</div>
+            
+            <h1>Para la Mujer que Ilumina<br>Mentes y Corazones</h1>
+            
+            <div class="subtitle">Luisa Fernanda López Quintero</div>
+
+            <div class="bible-verse">
+                <div class="verse-text">
+                    "Ayúdense unos a otros a llevar sus cargas, y así cumplirán la ley de Cristo."
+                </div>
+                <div class="verse-reference">— Gálatas 6:2</div>
+            </div>
+
+            <div class="message">
+                <p style="margin-bottom: 15px;">
+                    <strong>Señorita Luisa,</strong>
+                </p>
+                <p style="margin-bottom: 15px;">
+                    Hoy celebro no solo tu profesión, sino tu vocación de servir con amor. Admiro profundamente cómo dedicas tu vida a acompañar a otros en sus procesos más difíciles.
+                </p>
+                <p style="margin-bottom: 15px;">
+                    Tu conocimiento sana cerebros, pero tu corazón restaura almas. Eres luz en la oscuridad de quienes sufren, y guía para quienes han perdido el camino.
+                </p>
+                <p>
+                    Gracias por elegir esta noble profesión. Gracias por ser instrumento de sanidad y esperanza. Me siento inmensamente orgulloso de la mujer extraordinaria que eres.
+                </p>
+            </div>
+
+            <div class="signature">
+                Atentamente, Leonardo
+            </div>
+
+            <div class="date">
+                <strong>20 de Noviembre, 2025</strong><br>
+                ✨ Día del Psicólogo ✨<br>
+                Celebrando tu vocación de amor
+            </div>
+
+            <div class="footer-icon">💖🧠💖</div>
+        </div>
+    </div>
+</body>
+</html>
